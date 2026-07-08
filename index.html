@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison. — Objects of Quiet Luxury</title>
+  <meta name="description"
+    content="Maison. curates premium, timeless objects — headphones, watches, sneakers, bags — made to last a lifetime. Free shipping over $300." />
+  <meta name="keywords" content="quiet luxury, premium products, minimalist design, maison, curated goods" />
+  <meta name="author" content="Maison." />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://maison.store/" />
+  <meta property="og:title" content="Maison. — Objects of Quiet Luxury" />
+  <meta property="og:description" content="Curated premium objects made to last. Shop the new season collection." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200&q=80" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Maison. — Objects of Quiet Luxury" />
+  <meta name="twitter:description" content="Curated premium objects made to last. Shop the new season collection." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200&q=80" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar" role="banner">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a href="#hero" class="wordmark" aria-label="Maison home">Maison<span class="dot">.</span></a>
+      <ul class="nav-links" role="list">
+        <li><a href="#collection" class="nav-link">Collection</a></li>
+        <li><a href="#featured" class="nav-link">Featured</a></li>
+        <li><a href="#story" class="nav-link">Our Story</a></li>
+      </ul>
+      <button class="cart-btn" id="cart-btn" aria-label="Open shopping cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <path d="M16 10a4 4 0 0 1-8 0" />
+        </svg>
+        <span class="cart-badge" id="cart-badge" aria-live="polite" aria-label="Cart item count">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero" aria-label="Hero section">
+      <div class="hero-inner">
+
+        <!-- Left column -->
+        <div class="hero-content fade-up">
+          <div class="hero-pill">✨ New Season Collection</div>
+          <h1 class="hero-heading">
+            Objects of<br />
+            <em class="gradient-text">quiet luxury,</em><br />
+            made to last
+          </h1>
+          <p class="hero-subtitle">
+            We source the world's finest materials and partner with independent artisans to bring you pieces that grow
+            more beautiful with time.
+          </p>
+          <div class="hero-actions">
+            <a href="#collection" class="btn-primary" aria-label="Shop the collection">Shop the collection</a>
+            <a href="#story" class="hero-text-link">Our story ↓</a>
+          </div>
+        </div>
+
+        <!-- Right column -->
+        <div class="hero-visual fade-up" style="animation-delay: 0.18s;">
+          <div class="hero-image-wrap">
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=900&q=80"
+              alt="Warm, minimal living room with curated luxury objects on a linen sofa" class="hero-img"
+              loading="lazy" width="900" height="1100" />
+            <div class="hero-badge-card" aria-label="Social proof">
+              <div class="badge-avatars" aria-hidden="true">
+                <img src="https://i.pravatar.cc/32?img=1" alt="" />
+                <img src="https://i.pravatar.cc/32?img=2" alt="" />
+                <img src="https://i.pravatar.cc/32?img=3" alt="" />
+              </div>
+              <div class="badge-text">
+                <strong>Trusted by 24,000+</strong>
+                <span>happy customers</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== PERKS STRIP ===== -->
+    <section class="perks" id="featured" aria-label="Service perks">
+      <div class="perks-inner">
+
+        <article class="perk-item fade-up">
+          <div class="perk-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13" rx="1" />
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
+              <circle cx="5.5" cy="18.5" r="2.5" />
+              <circle cx="18.5" cy="18.5" r="2.5" />
+            </svg>
+          </div>
+          <div class="perk-text">
+            <strong>Free Shipping</strong>
+            <span>On all orders over $300</span>
+          </div>
+        </article>
+
+        <article class="perk-item fade-up" style="animation-delay: 0.1s;">
+          <div class="perk-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="1 4 1 10 7 10" />
+              <path d="M3.51 15a9 9 0 1 0 .49-3.5" />
+            </svg>
+          </div>
+          <div class="perk-text">
+            <strong>30-Day Returns</strong>
+            <span>No questions asked</span>
+          </div>
+        </article>
+
+        <article class="perk-item fade-up" style="animation-delay: 0.2s;">
+          <div class="perk-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <div class="perk-text">
+            <strong>2-Year Warranty</strong>
+            <span>Craftsmanship guaranteed</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== COLLECTION GRID ===== -->
+    <section class="collection" id="collection" aria-label="Product collection">
+      <div class="collection-inner">
+        <p class="eyebrow">THE EDIT</p>
+        <h2 class="section-heading">Curated for you</h2>
+        <p class="section-sub">A thoughtful selection of objects that earn their place in your life — each one chosen
+          for its craft, longevity, and understated beauty.</p>
+        <div class="product-grid" id="product-grid" role="list" aria-label="Products"></div>
+      </div>
+    </section>
+
+    <!-- ===== STORY SECTION ===== -->
+    <section class="story" id="story" aria-label="Brand story">
+      <div class="story-inner fade-up">
+        <p class="eyebrow">OUR PHILOSOPHY</p>
+        <h2 class="story-heading">Fewer, better things.</h2>
+        <p class="story-body">
+          We started Maison. with a simple belief: the world has enough stuff. What it needs is less, done better.
+          Every object we carry has been chosen because it solves a problem beautifully, lasts for years, and brings
+          a quiet satisfaction each time you use it. We'll never stock something just to fill a shelf.
+        </p>
+        <a href="#collection" class="btn-secondary">Explore the edit</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <span class="wordmark footer-wordmark">Maison<span class="dot">.</span></span>
+      <p class="footer-copy">© 2026 Maison. Crafted with care.</p>
+    </div>
+  </footer>
+
+  <!-- ===== CART DRAWER ===== -->
+  <div class="cart-backdrop" id="cart-backdrop" aria-hidden="true"></div>
+
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-label="Shopping cart"
+    aria-hidden="true">
+    <div class="cart-header">
+      <h2 class="cart-title">Your Cart</h2>
+      <button class="cart-close" id="cart-close" aria-label="Close cart">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="cart-body" id="cart-body" aria-live="polite"></div>
+
+    <div class="cart-footer" id="cart-footer"></div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
