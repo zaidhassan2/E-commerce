@@ -1,9 +1,3 @@
-/* ============================================
-   MAISON. — script.js
-   Fully dynamic shopping cart, product grid,
-   and all interactive behaviours.
-============================================ */
-
 'use strict';
 
 /* ---------- Product Data ---------- */
@@ -69,15 +63,15 @@ const products = [
 let cart = [];
 
 /* ---------- DOM References ---------- */
-const productGrid  = document.getElementById('product-grid');
-const cartBtn      = document.getElementById('cart-btn');
-const cartBadge    = document.getElementById('cart-badge');
+const productGrid = document.getElementById('product-grid');
+const cartBtn = document.getElementById('cart-btn');
+const cartBadge = document.getElementById('cart-badge');
 const cartBackdrop = document.getElementById('cart-backdrop');
-const cartDrawer   = document.getElementById('cart-drawer');
-const cartBody     = document.getElementById('cart-body');
-const cartFooter   = document.getElementById('cart-footer');
-const cartClose    = document.getElementById('cart-close');
-const navbar       = document.getElementById('navbar');
+const cartDrawer = document.getElementById('cart-drawer');
+const cartBody = document.getElementById('cart-body');
+const cartFooter = document.getElementById('cart-footer');
+const cartClose = document.getElementById('cart-close');
+const navbar = document.getElementById('navbar');
 
 /* ================================================
    PRODUCT GRID — render all product cards from data
@@ -256,9 +250,9 @@ function renderCart() {
     <div class="cart-row">
       <span>Shipping</span>
       <span>${shipping === 0
-        ? '<span class="free-ship">Free ✓</span>'
-        : '$' + shipping.toFixed(2)
-      }</span>
+      ? '<span class="free-ship">Free ✓</span>'
+      : '$' + shipping.toFixed(2)
+    }</span>
     </div>
     <div class="cart-row total">
       <span>Total</span>
